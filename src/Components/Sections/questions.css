@@ -1,0 +1,132 @@
+.faq {
+  padding: 60px 20px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+.faq-title {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.faq-title span {
+  color: #3b82f6;
+}
+
+.faq-subtitle {
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: auto;
+}
+
+.faq-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 0;
+  background: #fff;
+}
+
+.faq-question {
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-question::after {
+  content: "▼";
+  float: right;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.faq-item[open] .faq-question::after {
+  content: "▲";
+}
+
+.faq-answer {
+  padding: 0 20px 18px;
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+}
+.faq {
+  padding: 60px 20px;
+  text-align: center;
+  font-family: Inter, sans-serif;
+}
+
+.faq-title {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.faq-title span {
+  color: #3b82f6;
+}
+
+.faq-subtitle {
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: auto;
+}
+
+.faq-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* hide checkbox */
+.faq-item input {
+  display: none;
+}
+
+.faq-question {
+  display: block;
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  position: relative;
+}
+
+.faq-question::after {
+  content: "▼";
+  position: absolute;
+  right: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* answer hidden */
+.faq-answer {
+  display: none;
+  padding: 0 20px 18px;
+  font-size: 14px;
+  color: #475569;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* show answer */
+.faq-item input:checked + .faq-question::after {
+  content: "▲";
+}
+
+.faq-item input:checked + .faq-question + .faq-answer {
+  display: block;
+}

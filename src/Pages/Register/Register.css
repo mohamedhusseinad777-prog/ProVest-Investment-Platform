@@ -1,0 +1,272 @@
+.centered-page-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f7fe;
+  padding: 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+
+.centered-register-card {
+  width: 100%;
+  max-width: 680px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 45px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+
+.card-header {
+  margin-bottom: 25px;
+}
+
+.back-to-landing {
+  background: none;
+  border: none;
+  color: #8898aa;
+  cursor: pointer;
+  font-size: 0.85rem;
+  margin-bottom: 15px;
+}
+
+.auth-switcher {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  padding-bottom: 10px;
+  color: #adb5bd;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.switch-btn.active {
+  color: #00aeef;
+  border-bottom: 2px solid #00aeef;
+}
+
+
+.progress-stepper {
+  display: flex;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.step-fill {
+  flex: 1;
+  height: 5px;
+  background: #e9ecef;
+  border-radius: 10px;
+}
+
+.step-fill.active {
+  background: #1e293b;
+}
+
+.welcome-heading h2 {
+  font-size: 1.7rem;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.welcome-heading h2 span {
+  color: #00aeef;
+}
+
+.welcome-heading p {
+  color: #64748b;
+  margin-top: 5px;
+}
+
+
+.roles-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.role-option {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 15px 5px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+  background: #fcfcfc;
+}
+
+.role-option.selected {
+  border-color: #00aeef;
+  background: #f0faff;
+}
+
+.role-emoji {
+  font-size: 1.6rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.role-name {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 0.85rem;
+}
+
+.role-desc {
+  font-size: 0.7rem;
+  color: #64748b;
+  line-height: 1.2;
+}
+
+.select-indicator {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: #00aeef;
+  font-size: 0.8rem;
+}
+
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  background-color: #f8fafc;
+  color: #334155;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #00aeef;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(0, 174, 239, 0.1);
+}
+
+.password-input-box {
+  position: relative;
+}
+
+.password-input-box button {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+
+.password-rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.password-rules-grid li {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.password-rules-grid li.rule-met {
+  color: #10b981;
+  text-decoration: line-through;
+}
+
+.form-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-create {
+  background: #00aeef;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-create:hover {
+  background: #0096ce;
+}
+
+.btn-back {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 14px;
+  border-radius: 10px;
+  color:#0096ce ;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-divider {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+  color: #adb5bd;
+  font-size: 0.8rem;
+}
+
+.form-divider::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 1px;
+  background: #e2e8f0;
+}
+
+.form-divider span {
+  background: white;
+  padding: 0 15px;
+  position: relative;
+}
+
+.btn-google-auth {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #1e293b;
+}

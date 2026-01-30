@@ -1,0 +1,108 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("/src/Assets/Landing4.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* Content */
+.hero-content {
+  position: relative;
+  max-width: 900px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 22px;
+  letter-spacing: -0.5px;
+}
+
+.hero-content p {
+  font-size: 1.15rem;
+  color: #d1d1d1;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* Button */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  padding: 16px 34px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Primary Button */
+.btn.primary {
+  background: linear-gradient(135deg, #7b5cff, #5a3fff);
+  color: #fff;
+}
+
+/* Hover */
+.btn.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(123, 92, 255, 0.45);
+}
+
+/* 🔥 Pulse Animation */
+.animated {
+  animation: pulse 2.2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(123, 92, 255, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgba(123, 92, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(123, 92, 255, 0);
+  }
+}
+
+/* Arrow */
+.arrow {
+  font-size: 1.2rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+  animation: arrowMove 1.2s infinite alternate;
+}
+
+@keyframes arrowMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(8px);
+  }
+}

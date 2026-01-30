@@ -1,0 +1,83 @@
+.investment {
+  padding: 100px 20px;
+  background: linear-gradient(90deg, #5b21b6 0%, #7ca2cf 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+.investment-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* LEFT */
+.investment-text {
+  flex: 1;
+}
+
+.investment-text h1 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #ffffff; /* ✔ أبيض */
+  margin-bottom: 24px;
+}
+
+.investment-text h1 span {
+  display: block;
+  color: #c7d2fe; /* ✔ بنفسجي فاتح زي الصورة */
+  font-weight: 600;
+}
+
+.investment-text p {
+  margin: 28px 0 40px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #e0e7ff;
+  max-width: 480px;
+}
+
+/* BUTTON */
+.investment-btn {
+  padding: 14px 32px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background: #ffffff; /* ✔ أبيض */
+  color: #111827;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.investment-btn:hover {
+  background: #e5e7eb;
+}
+
+/* RIGHT */
+.investment-image {
+  flex: 1;
+  text-align: center;
+}
+
+.investment-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 24px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .investment-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .investment-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

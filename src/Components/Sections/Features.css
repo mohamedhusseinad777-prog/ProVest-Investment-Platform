@@ -1,0 +1,119 @@
+/* ===== Font ===== */
+.features {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ===== Section ===== */
+.features {
+  padding: 20px 0;
+  /* لون خلفية جديد أفضل */
+  background: #f7f7f7; /* أزرق فاتح هادي ومريح للعين */
+  text-align: center;
+}
+
+/* ===== Title ===== */
+.features-title {
+  font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.features-subtitle {
+  margin-top: 6px;
+  font-size: 20px;
+  color: #64748b;
+}
+
+/* ===== Grid ===== */
+.features-grid {
+  margin-top: 40px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+/* ===== Card ===== */
+.feature-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 34px 30px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+  /* Animation entry */
+  opacity: 0;
+  transform: translateY(30px) scale(0.96);
+  animation: cardIn 0.8s ease forwards;
+  position: relative;
+}
+
+/* staggered animation */
+.feature-card:nth-child(1) { animation-delay: 0.1s; }
+.feature-card:nth-child(2) { animation-delay: 0.25s; }
+.feature-card:nth-child(3) { animation-delay: 0.4s; }
+.feature-card:nth-child(4) { animation-delay: 0.55s; }
+
+/* ===== Hover effect قوي ===== */
+.feature-card:hover {
+  transform: translateY(-15px) scale(1.06);
+  box-shadow: 0 28px 60px rgba(37, 99, 235, 0.3);
+  border: 1px solid rgba(37, 99, 235, 0.3);
+}
+
+/* ===== Icon ===== */
+.feature-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #dbeafe, #eef2ff);
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+/* ===== Text ===== */
+.feature-card h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  /* gradient مثل platform */
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.feature-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #64748b;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* ===== Animation ===== */
+@keyframes cardIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}

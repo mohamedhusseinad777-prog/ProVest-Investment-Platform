@@ -1,0 +1,152 @@
+/* ======================= Section Styling ======================= */
+.how-it-works {
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+ 
+}
+
+/* ======================= Main Title ======================= */
+.how-title {
+  font-size: 50px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% 200%;
+  animation: gradientMove 6s ease infinite;
+  margin-bottom: 10px;
+}
+
+/* ======================= Subtitle ======================= */
+.how-subtitle {
+  font-size: 20px;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+/* ======================= Section Labels ======================= */
+.how-label {
+  font-size: 30px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #4f46e5, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 25px;
+}
+
+/* ======================= Steps Grid ======================= */
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto 50px;
+}
+
+/* ======================= Step Card ======================= */
+.how-step {
+  text-align: center;
+  padding: 30px 25px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+
+  /* Floating animation (always on) */
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+.how-step:nth-child(1) { animation-delay: 0s; }
+.how-step:nth-child(2) { animation-delay: 1.5s; }
+.how-step:nth-child(3) { animation-delay: 3s; }
+
+.how-step:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* ======================= Icon ======================= */
+.how-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 28px;
+  background: #eef2ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: #4f46e5;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Pulse animation */
+.how-icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(79, 70, 229, 0.25);
+  animation: pulseIcon 3s ease-out infinite;
+}
+
+.how-icon:hover {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6, #f472b6);
+  color: #ffffff;
+  transform: scale(0.9);
+}
+
+/* ======================= Text ======================= */
+.how-step h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4f46e5;
+  margin-bottom: 14px;
+}
+
+.how-step p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.8;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+/* ======================= Animations ======================= */
+@keyframes floatCard {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes pulseIcon {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ======================= Mobile ======================= */
+@media (max-width: 900px) {
+  .how-steps {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .how-label {
+    margin-bottom: 60px;
+  }
+}
